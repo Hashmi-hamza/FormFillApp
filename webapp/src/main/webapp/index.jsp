@@ -1,251 +1,129 @@
-~
-~
 <%@ page language="java" contentType="text/html; charset=UTF-8"
-    pageEncoding="UTF-8"%>
+pageEncoding="UTF-8"%>
 
-<!DOCTYPE html>
-<html lang="en">
+\<!DOCTYPE html>
 
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+\<html lang="en"> \<head> \<meta charset="UTF-8"> \<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>For My Beautiful Wife ❤️</title>
+\<title>For My Shifu Darling ❤️\</title>
 
-<style>
+\<style> \* {     margin: 0;     padding: 0;     box-sizing: border-box; }  body {     font-family: 'Segoe UI', sans-serif;     min-height: 100vh;     background: linear-gradient(135deg, #ffd1dc, #ff9a9e, #fbc2eb);     display: flex;     justify-content: center;     align-items: center;     overflow-x: hidden;     padding: 20px; }  .heart {     position: fixed;     bottom: -30px;     animation: float 8s linear infinite;     opacity: 0.6;     pointer-events: none; }  @keyframes float {     to {         transform: translateY(-110vh) rotate(360deg);         opacity: 0;     } }  .card {     background: rgba(255,255,255,0.94);     max-width: 550px;     width: 100%;     padding: 40px 30px;     border-radius: 25px;     text-align: center;     box-shadow: 0 15px 50px rgba(180,50,100,0.2);     position: relative;     z-index: 2; }  h1 {     color: #d63384;     font-size: 32px;     margin: 15px 0; }  .subtitle {     color: #777;     line-height: 1.8;     margin: 15px 0 25px; }  .big-heart {     font-size: 65px;     animation: beat 1.2s infinite; }  @keyframes beat {     50% { transform: scale(1.2); } }  .pink-btn {     background: linear-gradient(135deg, #ff4b8b, #ff85a2);     color: white;     border: none;     padding: 16px 30px;     font-size: 17px;     font-weight: bold;     border-radius: 40px;     cursor: pointer;     box-shadow: 0 8px 20px rgba(255,75,139,0.3);     transition: 0.3s; }  .pink-btn\:hover {     transform: scale(1.07); }  #surprise {     display: none;     margin-top: 30px;     animation: appear 1.2s ease; }  @keyframes appear {     from { opacity: 0; transform: translateY(30px); }     to { opacity: 1; transform: translateY(0); } }  .letter {     background: #fff0f5;     padding: 25px;     border-radius: 18px;     color: #a52a5c;     line-height: 2;     text-align: left;     margin-top: 20px; }  .letter h2 {     text-align: center;     margin-bottom: 20px;     color: #d63384; }  .letter p {     margin-bottom: 15px; }  .signature {     text-align: right;     font-weight: bold;     color: #d63384;     margin-top: 20px; }  .footer {     margin-top: 30px;     color: #d63384;     font-size: 14px; }  \</style>
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+\</head>
+
+\<body>
+
+\<script>
+for(let i = 0; i < 20; i++) {
+&#x20;   let heart = document.createElement("div");
+&#x20;   heart.className = "heart";
+&#x20;   heart.innerHTML = ["❤️","💕","💗","💖"][i % 4];
+&#x20;   heart.style.left = Math.random() \* 100 + "vw";
+&#x20;   heart.style.animationDuration = (5 + Math.random() \* 6) + "s";
+&#x20;   heart.style.animationDelay = Math.random() \* 5 + "s";
+&#x20;   document.body.appendChild(heart);
 }
+\</script>
 
-body {
-    font-family: 'Segoe UI', sans-serif;
-    min-height: 100vh;
-    background: linear-gradient(135deg, #ffdde1, #ee9ca7, #d8b4fe);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 30px 15px;
-    overflow-x: hidden;
-}
+\<div class="card">
 
-/* Floating Hearts */
+```
+<div class="big-heart">💝</div>
 
-.heart {
-    position: fixed;
-    bottom: -50px;
-    font-size: 25px;
-    animation: float 8s infinite ease-in;
-    opacity: 0.6;
-    pointer-events: none;
-}
+<h1>Hey Shifu Darling!</h1>
 
-@keyframes float {
-    0% {
-        transform: translateY(0) rotate(0deg);
-        opacity: 0;
-    }
+<p class="subtitle">
+    I have a little surprise for you.
+    <br>
+    Something special, created with lots of love.
+    <br><br>
+    Are you ready, my princess? 🥰
+</p>
 
-    50% {
-        opacity: 0.8;
-    }
+<button class="pink-btn" onclick="openSurprise()">
+    💌 Open Your Surprise
+</button>
 
-    100% {
-        transform: translateY(-110vh) rotate(360deg);
-        opacity: 0;
-    }
-}
+<div id="surprise">
 
-/* Main Card */
+    <div class="big-heart">❤️</div>
 
-.container {
-    width: 100%;
-    max-width: 550px;
-    background: rgba(255,255,255,0.90);
-    padding: 40px;
-    border-radius: 25px;
-    box-shadow: 0 15px 50px rgba(0,0,0,0.15);
-    text-align: center;
-    position: relative;
-    z-index: 2;
-}
+    <div class="letter">
 
-.emoji {
-    font-size: 55px;
-    margin-bottom: 15px;
-}
+        <h2>My Dearest Shifu Darling 🌹</h2>
 
-h1 {
-    color: #d63384;
-    font-size: 30px;
-    margin-bottom: 15px;
-}
+        <p>
+            My Love,
+        </p>
 
-.subtitle {
-    color: #777;
-    font-size: 16px;
-    line-height: 1.7;
-    margin-bottom: 20px;
-}
+        <p>
+            I don't know how to express everything
+            my heart feels for you, but I want you
+            to know one thing...
+        </p>
 
-.love-message {
-    background: #fff0f5;
-    padding: 20px;
-    border-radius: 15px;
-    margin: 25px 0;
-    color: #c2185b;
-    line-height: 1.8;
-    font-style: italic;
-}
+        <p>
+            You are the most beautiful part of my life.
+            Your smile is my favourite view, your happiness
+            is my biggest wish, and your presence makes
+            every ordinary day extraordinary.
+        </p>
 
-.divider {
-    border: none;
-    height: 2px;
-    background: linear-gradient(to right, #ff9a9e, #fad0c4);
-    margin: 25px 0;
-}
+        <p>
+            I may not be perfect, and I may not always
+            find the right words, but my love for you
+            is something I never want you to doubt.
+        </p>
 
-/* Form */
+        <p>
+            If I could choose again, in every lifetime,
+            in every world, and in every universe...
+            I would still choose YOU. ❤️
+        </p>
 
-label {
-    display: block;
-    text-align: left;
-    margin: 15px 0 7px;
-    color: #555;
-    font-weight: 600;
-}
+        <p>
+            Thank you for being my happiness,
+            my strength, my best friend,
+            and my forever person.
+        </p>
 
-input {
-    width: 100%;
-    padding: 14px;
-    border: 1px solid #f3c4d5;
-    border-radius: 10px;
-    outline: none;
-    font-size: 15px;
-    transition: 0.3s;
-}
+        <p>
+            I promise to keep making memories with you,
+            making you smile, annoying you sometimes 😜,
+            and loving you more with every passing day.
+        </p>
 
-input:focus {
-    border-color: #e75480;
-    box-shadow: 0 0 8px rgba(231,84,128,0.2);
-}
+        <p>
+            One last thing...
+            You are not just my today.
+            You are all my tomorrows. 💍
+        </p>
 
-.registerbtn {
-    width: 100%;
-    padding: 15px;
-    margin-top: 25px;
-    border: none;
-    border-radius: 30px;
-    background: linear-gradient(135deg, #ff758c, #ff7eb3);
-    color: white;
-    font-size: 17px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.registerbtn:hover {
-    transform: scale(1.04);
-    box-shadow: 0 8px 20px rgba(255,117,140,0.4);
-}
-
-.footer {
-    margin-top: 25px;
-    color: #999;
-    font-size: 14px;
-}
-
-.footer span {
-    color: #e75480;
-}
-
-</style>
-
-</head>
-
-<body>
-
-<!-- Floating Hearts -->
-
-<div class="heart" style="left:10%; animation-delay:0s;">❤️</div>
-<div class="heart" style="left:25%; animation-delay:2s;">💕</div>
-<div class="heart" style="left:45%; animation-delay:1s;">💗</div>
-<div class="heart" style="left:65%; animation-delay:3s;">❤️</div>
-<div class="heart" style="left:85%; animation-delay:2s;">💖</div>
-
-<div class="container">
-
-    <div class="emoji">💝</div>
-
-    <h1>Hey My Beautiful Wife!</h1>
-
-    <p class="subtitle">
-        Welcome to your little corner of happiness.
-        <br>
-        I made something special just for you!
-    </p>
-
-    <div class="love-message">
-
-        "In a world full of millions of people,
-        my heart chose you.
-
-        You are my favourite notification,
-        my happiest thought,
-        and my forever person.
-
-        Life is more beautiful because you are in it. ❤️"
+        <div class="signature">
+            Forever Yours,<br>
+            Your Loving Husband ❤️
+        </div>
 
     </div>
 
-    <hr class="divider">
-
-    <h2 style="color:#d63384;">
-        A Little Something About You 🌹
+    <h2 style="color:#d63384; margin-top:25px;">
+        I LOVE YOU, SHIFU DARLING! 💋
     </h2>
 
-    <p class="subtitle" style="margin-top:10px;">
-        Because someone as special as you deserves
-        something made with love!
+    <p style="color:#d63384; margin-top:10px;">
+        You + Me = Forever ❤️
     </p>
-
-    <form action="action_page.php" method="post">
-
-        <label for="name">Your Beautiful Name ❤️</label>
-        <input type="text" placeholder="Enter your name"
-               name="name" id="name" required>
-
-        <label for="email">Your Email Address 💌</label>
-        <input type="email" placeholder="Enter your email"
-               name="email" id="email" required>
-
-        <label for="psw">Create Your Password 🔐</label>
-        <input type="password" placeholder="Enter password"
-               name="psw" id="psw" required>
-
-        <label for="psw-repeat">Repeat Your Password 💗</label>
-        <input type="password" placeholder="Repeat password"
-               name="psw-repeat" id="psw-repeat" required>
-
-        <button type="submit" class="registerbtn">
-            Register With Love ❤️
-        </button>
-
-    </form>
-
-    <div class="footer">
-
-        Made with <span>❤️</span> especially for you.
-
-        <br><br>
-
-        Forever Yours! 💕
-
-    </div>
 
 </div>
 
-</body>
-</html>
+<div class="footer">
+    Made with endless love, just for you. 💕
+</div>
+```
+
+\</div>
+
+\<script> function openSurprise() {     document.getElementById("surprise").style.display = "block";      document.querySelector(".pink-btn").style.display = "none";      document.getElementById("surprise").scrollIntoView({         behavior: "smooth",         block: "nearest"     }); } \</script>
+
+\</body> \</html>
+
