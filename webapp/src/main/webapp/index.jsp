@@ -1,286 +1,107 @@
-<%@ page contentType="text/html;charset=UTF-8" language="java" %>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>For My Shifu Darling ❤️</title>
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+\<!DOCTYPE html>
 
-        body {
-            min-height: 100vh;
-            font-family: 'Segoe UI', Arial, sans-serif;
-            background: linear-gradient(135deg, #ffd1dc, #e6ccff, #ffe6f0);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 25px;
-            overflow-x: hidden;
-        }
+\<html lang="en">
+\<head>
+\<meta charset="UTF-8">
+\<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        .heart {
-            position: fixed;
-            bottom: -30px;
-            color: #ff4f87;
-            font-size: 22px;
-            animation: floatUp 7s linear infinite;
-            pointer-events: none;
-            z-index: 0;
-        }
+\<title>A Gift For My Queen 💜\</title>
 
-        @keyframes floatUp {
-            0% {
-                transform: translateY(0) rotate(0deg);
-                opacity: 1;
-            }
-            100% {
-                transform: translateY(-110vh) rotate(360deg);
-                opacity: 0;
-            }
-        }
+\<style> \* {     margin: 0;     padding: 0;     box-sizing: border-box; }  body {     min-height: 100vh;     background: linear-gradient(135deg, #090920, #241044, #111b3d);     font-family: 'Segoe UI', sans-serif;     color: white;     display: flex;     justify-content: center;     align-items: center;     padding: 20px;     overflow-x: hidden; }  .stars {     position: fixed;     color: #ffd700;     animation: sparkle 3s infinite alternate;     pointer-events: none; }  @keyframes sparkle {     from { opacity: 0.2; transform: scale(0.7); }     to { opacity: 1; transform: scale(1.3); } }  .container {     width: 100%;     max-width: 650px;     background: rgba(255,255,255,0.08);     border: 1px solid rgba(255,215,0,0.5);     border-radius: 25px;     padding: 40px 25px;     text-align: center;     box-shadow: 0 0 40px rgba(180,120,255,0.2);     backdrop-filter: blur(12px);     position: relative;     z-index: 2; }  .crown {     font-size: 55px;     margin-bottom: 15px; }  h1 {     color: #ffd700;     font-size: 32px;     margin-bottom: 15px; }  .subtitle {     color: #e3d5ff;     line-height: 1.8;     margin-bottom: 30px; }  .gift {     font-size: 90px;     cursor: pointer;     display: inline-block;     animation: bounce 1.5s infinite;     transition: transform 0.3s; }  .gift\:hover {     transform: scale(1.2); }  @keyframes bounce {     0%, 100% { transform: translateY(0); }     50% { transform: translateY(-15px); } }  .click-text {     color: #ffd700;     margin-top: 15px;     font-weight: bold; }  #surprise {     display: none;     margin-top: 30px;     animation: reveal 1s ease; }  @keyframes reveal {     from {         opacity: 0;         transform: translateY(30px);     }     to {         opacity: 1;         transform: translateY(0);     } }  .letter {     background: linear-gradient(135deg, #f5eaff, #fff4d6);     color: #38205b;     border-radius: 20px;     padding: 25px;     text-align: left;     line-height: 1.9; }  .letter h2 {     color: #7b2cbf;     text-align: center;     margin-bottom: 20px; }  .letter p {     margin-bottom: 15px; }  .signature {     text-align: center;     color: #8a5a00;     font-weight: bold;     font-size: 19px;     margin-top: 20px; }  .final-message {     color: #ffd700;     font-size: 23px;     font-weight: bold;     margin-top: 25px; }  .footer {     color: #d8c4ff;     margin-top: 25px;     font-size: 13px; }  @media(max-width: 500px) {     h1 { font-size: 26px; }     .container { padding: 30px 18px; }     .letter { padding: 18px; } } \</style>
 
-        .card {
-            position: relative;
-            z-index: 1;
-            width: 100%;
-            max-width: 650px;
-            background: rgba(255, 255, 255, 0.94);
-            padding: 40px 28px;
-            border-radius: 25px;
-            text-align: center;
-            box-shadow: 0 15px 45px rgba(180, 70, 120, 0.2);
-        }
+\</head>
 
-        .main-heart {
-            font-size: 65px;
-            margin-bottom: 15px;
-            animation: heartbeat 1.5s infinite;
-        }
+\<body>
 
-        @keyframes heartbeat {
-            0%, 100% { transform: scale(1); }
-            50% { transform: scale(1.15); }
-        }
+\<div class="container">
 
-        h1 {
-            color: #e84375;
-            font-size: 34px;
-            margin-bottom: 15px;
-        }
+```
+<div class="crown">👑</div>
 
-        .intro {
-            color: #76536a;
-            font-size: 17px;
-            line-height: 1.7;
-            margin-bottom: 25px;
-        }
+<h1>For My Shifu Darling 💜</h1>
 
-        .pink-btn {
-            border: none;
-            background: linear-gradient(45deg, #ff4f87, #ff82aa);
-            color: white;
-            padding: 15px 28px;
-            border-radius: 35px;
-            font-size: 17px;
-            font-weight: bold;
-            cursor: pointer;
-            box-shadow: 0 6px 18px rgba(255, 79, 135, 0.3);
-            transition: transform 0.2s;
-        }
+<p class="subtitle">
+    To the Queen of my heart...<br>
+    I have something very special for you.<br>
+    A little gift filled with unlimited love! ✨
+</p>
 
-        .pink-btn:hover {
-            transform: scale(1.06);
-        }
+<div class="gift" id="gift">🎁</div>
 
-        #surprise {
-            display: none;
-            margin-top: 30px;
-            padding: 25px;
-            background: #fff0f5;
-            border: 2px solid #ffc1d5;
-            border-radius: 18px;
-            text-align: left;
-            animation: appear 0.8s ease;
-        }
+<p class="click-text" id="clickText">
+    ✨ Tap the gift to open your surprise ✨
+</p>
 
-        @keyframes appear {
-            from {
-                opacity: 0;
-                transform: translateY(20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
+<div id="surprise">
 
-        #surprise h2 {
-            text-align: center;
-            color: #e84375;
-            margin-bottom: 20px;
-        }
+    <div class="letter">
 
-        #surprise p {
-            color: #68475a;
-            font-size: 16px;
-            line-height: 1.9;
-            margin-bottom: 15px;
-        }
+        <h2>💜 My Beautiful Queen 💜</h2>
 
-        .signature {
-            text-align: center;
-            color: #e84375 !important;
-            font-size: 21px !important;
-            font-weight: bold;
-            margin-top: 25px;
-        }
+        <p>My Dearest Shifu Darling,</p>
 
-        .footer {
-            color: #b66b8b;
-            font-size: 13px;
-            margin-top: 25px;
-        }
-
-        @media (max-width: 500px) {
-            .card {
-                padding: 30px 18px;
-            }
-
-            h1 {
-                font-size: 27px;
-            }
-
-            .intro {
-                font-size: 15px;
-            }
-
-            #surprise {
-                padding: 18px;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-    <div class="card">
-
-        <div class="main-heart">❤️</div>
-
-        <h1>Hey Shifu Darling! 💕</h1>
-
-        <p class="intro">
-            Someone has a very special message for you... 🥰
-            <br>
-            You are the most beautiful part of my life.
-            <br>
-            I made something special just for you!
+        <p>
+            If I had to choose one beautiful thing
+            in this entire universe, I would choose
+            you again and again.
         </p>
 
-        <button type="button" class="pink-btn" id="surpriseBtn">
-            💌 Open Your Surprise
-        </button>
+        <p>
+            You are the reason behind my smile,
+            the peace in my heart and the happiness
+            I never want to lose.
+        </p>
 
-        <div id="surprise">
+        <p>
+            I don't need a perfect world.
+            I just need you beside me.
+            Your presence makes even the simplest
+            moments feel magical.
+        </p>
 
-            <h2>💖 A Letter Just For You 💖</h2>
+        <p>
+            I promise to stand beside you,
+            celebrate your happiness, support your dreams
+            and love you through every chapter of life.
+        </p>
 
-            <p>
-                My Dearest Shifu Darling,
-            </p>
+        <p>
+            You are my favourite person,
+            my greatest blessing and my forever love.
+        </p>
 
-            <p>
-                I don't know how to explain in words how special you are
-                to me. You came into my life and made everything more
-                beautiful.
-            </p>
+        <p>
+            And if life gives me a thousand chances,
+            I will choose you in every single one. ❤️
+        </p>
 
-            <p>
-                Your smile is my favourite view, your happiness is my
-                biggest wish, and your love is my greatest blessing.
-            </p>
-
-            <p>
-                I may not be perfect, but I promise to keep choosing you,
-                loving you, supporting you and making you smile every
-                single day.
-            </p>
-
-            <p>
-                Thank you for being my happiness, my strength, my best
-                friend and my favourite person in this whole world.
-            </p>
-
-            <p>
-                No matter what happens, remember one thing:
-                you will always have a special place in my heart.
-            </p>
-
-            <p>
-                I love you more than yesterday and less than tomorrow.
-                ❤️
-            </p>
-
-            <p class="signature">
-                Forever Yours,<br>
-                Your Loving Husband ❤️
-            </p>
-
-        </div>
-
-        <div class="footer">
-            Made with ❤️ only for Shifu Darling
+        <div class="signature">
+            Forever & Always,<br>
+            Your Loving Husband ❤️
         </div>
 
     </div>
 
-    <script>
-        // Open the surprise when the button is clicked
-        document.addEventListener("DOMContentLoaded", function() {
+    <div class="final-message">
+        YOU ARE MY FOREVER QUEEN! 👑💜
+    </div>
 
-            const button = document.getElementById("surpriseBtn");
-            const surprise = document.getElementById("surprise");
+    <p style="color:#e3d5ff; margin-top:15px;">
+        One heart. One love. One lifetime. ❤️
+    </p>
 
-            button.addEventListener("click", function() {
+</div>
 
-                surprise.style.display = "block";
-                button.style.display = "none";
+<div class="footer">
+    Crafted with endless love, only for Shifu Darling ✨
+</div>
+```
 
-                surprise.scrollIntoView({
-                    behavior: "smooth",
-                    block: "center"
-                });
+\</div>
 
-            });
+\<script>  // Create beautiful golden stars for (let i = 0; i < 35; i++) {     let star = document.createElement("div");     star.className = "stars";     star.innerHTML = "✦";      star.style.left = Math.random() \* 100 + "vw";     star.style.top = Math.random() \* 100 + "vh";     star.style.fontSize = (10 + Math.random() \* 15) + "px";     star.style.animationDelay = Math.random() \* 3 + "s";      document.body.appendChild(star); }  // Open gift on click document.addEventListener("DOMContentLoaded", function() {      const gift = document.getElementById("gift");     const surprise = document.getElementById("surprise");     const clickText = document.getElementById("clickText");      gift.addEventListener("click", function() {          surprise.style.display = "block";         gift.style.display = "none";         clickText.style.display = "none";          surprise.scrollIntoView({             behavior: "smooth",             block: "center"         });      });  });  \</script>
 
-            // Floating hearts animation
-            function createHeart() {
-                const heart = document.createElement("div");
+\</body> \</html>
 
-                heart.className = "heart";
-                heart.innerHTML = "❤️";
-
-                heart.style.left = Math.random() * 100 + "vw";
-                heart.style.animationDuration =
-                    (4 + Math.random() * 4) + "s";
-
-                document.body.appendChild(heart);
-
-                setTimeout(function() {
-                    heart.remove();
-                }, 8000);
-            }
-
-            setInterval(createHeart, 500);
-
-        });
-    </script>
-
-</body>
-</html>
