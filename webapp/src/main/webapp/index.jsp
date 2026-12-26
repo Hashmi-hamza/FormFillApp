@@ -2,233 +2,239 @@
 
 \<!DOCTYPE html>
 
-\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>Quranic Reflections | آیاتِ قرآنی\</title>
+\<html lang="en">
+\<head>
+\<meta charset="UTF-8">
+\<meta name="viewport" content="width=device-width, initial-scale=1.0">
+\<title>Quranic Reflections | آیاتِ قرآنی\</title>
 
-```
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+\<link href="[https://fonts.googleapis.com/css2?family=Amiri\:wght@400;700&family=Noto+Nastaliq+Urdu&family=Poppins\:wght@300;400;500;600;700&display=swap](https://fonts.googleapis.com/css2?family=Amiri\:wght@400;700\&family=Noto+Nastaliq+Urdu\&family=Poppins\:wght@300;400;500;600;700\&display=swap)" rel="stylesheet">
 
-<style>
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+\<style>
+\* {
+&#x20;   margin: 0;
+&#x20;   padding: 0;
+&#x20;   box-sizing: border-box;
+}
 
-    body {
-        font-family: 'Poppins', sans-serif;
-        background: #071c17;
-        color: #f5f1df;
-        min-height: 100vh;
-    }
+body {
+&#x20;   font-family: 'Poppins', sans-serif;
+&#x20;   background: #071c17;
+&#x20;   color: #f5f1df;
+&#x20;   min-height: 100vh;
+}
 
-    header {
-        text-align: center;
-        padding: 65px 20px 45px;
-        background: linear-gradient(135deg, #0b3025, #071c17);
-        border-bottom: 1px solid rgba(218, 183, 93, 0.3);
-    }
+header {
+&#x20;   text-align: center;
+&#x20;   padding: 65px 20px 45px;
+&#x20;   background: linear-gradient(135deg, #0b3025, #071c17);
+&#x20;   border-bottom: 1px solid rgba(218,183,93,0.3);
+}
 
-    .bismillah {
-        font-family: 'Amiri', serif;
-        font-size: 35px;
-        color: #e8c875;
-        margin-bottom: 22px;
-        direction: rtl;
-    }
+.bismillah {
+&#x20;   font-family: 'Amiri', serif;
+&#x20;   font-size: 35px;
+&#x20;   color: #e8c875;
+&#x20;   margin-bottom: 22px;
+&#x20;   direction: rtl;
+}
 
-    header h1 {
-        color: #e8c875;
-        font-size: clamp(30px, 5vw, 48px);
-        letter-spacing: 1px;
-    }
+header h1 {
+&#x20;   color: #e8c875;
+&#x20;   font-size: clamp(30px, 5vw, 48px);
+}
 
-    header h2 {
-        font-family: 'Amiri', serif;
-        font-size: 30px;
-        margin-top: 8px;
-        color: #fff5d6;
-    }
+header h2 {
+&#x20;   font-family: 'Amiri', serif;
+&#x20;   font-size: 30px;
+&#x20;   margin-top: 8px;
+}
 
-    header p {
-        color: #c2d2c9;
-        margin-top: 15px;
-        font-size: 14px;
-    }
+header p {
+&#x20;   color: #c2d2c9;
+&#x20;   margin-top: 15px;
+&#x20;   font-size: 14px;
+}
 
-    .decoration {
-        color: #d9b75d;
-        font-size: 24px;
-        margin-top: 20px;
-    }
+.decoration {
+&#x20;   color: #d9b75d;
+&#x20;   font-size: 24px;
+&#x20;   margin-top: 20px;
+}
 
-    .container {
-        max-width: 1050px;
-        margin: 35px auto;
-        padding: 0 20px;
-    }
+.container {
+&#x20;   max-width: 1050px;
+&#x20;   margin: 35px auto;
+&#x20;   padding: 0 20px;
+}
 
-    .intro {
-        text-align: center;
-        margin-bottom: 30px;
-    }
+.intro {
+&#x20;   text-align: center;
+&#x20;   margin-bottom: 30px;
+}
 
-    .intro h2 {
-        color: #e8c875;
-        font-size: 25px;
-        margin-bottom: 10px;
-    }
+.intro h2 {
+&#x20;   color: #e8c875;
+&#x20;   font-size: 25px;
+&#x20;   margin-bottom: 10px;
+}
 
-    .intro p {
-        color: #c1d0c8;
-        font-size: 14px;
-    }
+.intro p {
+&#x20;   color: #c1d0c8;
+&#x20;   font-size: 14px;
+}
 
-    .search-box {
-        width: 100%;
-        max-width: 550px;
-        display: block;
-        margin: 25px auto 35px;
-        padding: 15px 20px;
-        border-radius: 30px;
-        border: 1px solid #b99b4d;
-        background: #102c23;
-        color: white;
-        outline: none;
-        font-size: 15px;
-    }
+.search-box {
+&#x20;   width: 100%;
+&#x20;   max-width: 550px;
+&#x20;   display: block;
+&#x20;   margin: 25px auto 35px;
+&#x20;   padding: 15px 20px;
+&#x20;   border-radius: 30px;
+&#x20;   border: 1px solid #b99b4d;
+&#x20;   background: #102c23;
+&#x20;   color: white;
+&#x20;   outline: none;
+&#x20;   font-size: 15px;
+}
 
-    .search-box::placeholder {
-        color: #aebdb4;
-    }
+.search-box::placeholder {
+&#x20;   color: #aebdb4;
+}
 
-    .ayah-card {
-        background: linear-gradient(145deg, #12372b, #0c281f);
-        border: 1px solid rgba(218, 183, 93, 0.35);
-        border-radius: 18px;
-        padding: 30px;
-        margin-bottom: 28px;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.18);
-        transition: transform 0.3s, border-color 0.3s;
-    }
+.ayah-card {
+&#x20;   background: linear-gradient(145deg, #12372b, #0c281f);
+&#x20;   border: 1px solid rgba(218,183,93,0.35);
+&#x20;   border-radius: 18px;
+&#x20;   padding: 30px;
+&#x20;   margin-bottom: 28px;
+&#x20;   box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+&#x20;   transition: transform 0.3s, border-color 0.3s;
+}
 
-    .ayah-card:hover {
-        transform: translateY(-4px);
-        border-color: #e8c875;
-    }
+.ayah-card\:hover {
+&#x20;   transform: translateY(-4px);
+&#x20;   border-color: #e8c875;
+}
 
-    .surah-name {
-        color: #e8c875;
-        font-size: 14px;
-        font-weight: 600;
-        letter-spacing: 1px;
-        margin-bottom: 22px;
-    }
+.surah-name {
+&#x20;   color: #e8c875;
+&#x20;   font-size: 14px;
+&#x20;   font-weight: 600;
+&#x20;   letter-spacing: 1px;
+&#x20;   margin-bottom: 22px;
+}
 
-    .arabic {
-        font-family: 'Amiri', serif;
-        direction: rtl;
-        text-align: center;
-        font-size: clamp(27px, 4vw, 39px);
-        line-height: 2.1;
-        color: #fff4d4;
-        margin: 15px 0 25px;
-    }
+.arabic {
+&#x20;   font-family: 'Amiri', serif;
+&#x20;   direction: rtl;
+&#x20;   text-align: center;
+&#x20;   font-size: clamp(27px, 4vw, 39px);
+&#x20;   line-height: 2.1;
+&#x20;   color: #fff4d4;
+&#x20;   margin: 15px 0 25px;
+}
 
-    .translation {
-        border-top: 1px solid rgba(218, 183, 93, 0.22);
-        padding-top: 18px;
-        margin-top: 18px;
-    }
+.translation {
+&#x20;   border-top: 1px solid rgba(218,183,93,0.22);
+&#x20;   padding-top: 18px;
+&#x20;   margin-top: 18px;
+}
 
-    .translation h3 {
-        color: #e8c875;
-        font-size: 15px;
-        margin-bottom: 10px;
-    }
+.translation h3 {
+&#x20;   color: #e8c875;
+&#x20;   font-size: 15px;
+&#x20;   margin-bottom: 10px;
+}
 
-    .translation p {
-        color: #e0e9e2;
-        font-size: 14px;
-        line-height: 1.9;
-    }
+.translation p {
+&#x20;   color: #e0e9e2;
+&#x20;   font-size: 14px;
+&#x20;   line-height: 1.9;
+}
 
-    .urdu {
-        font-family: 'Noto Nastaliq Urdu', serif;
-        direction: rtl;
-        text-align: right;
-        font-size: 19px !important;
-        line-height: 2.5 !important;
-    }
+.urdu {
+&#x20;   font-family: 'Noto Nastaliq Urdu', serif;
+&#x20;   direction: rtl;
+&#x20;   text-align: right;
+&#x20;   font-size: 19px !important;
+&#x20;   line-height: 2.5 !important;
+}
 
-    .reference {
-        text-align: right;
-        color: #d9b75d;
-        font-size: 12px;
-        margin-top: 20px;
-    }
+.reference {
+&#x20;   text-align: right;
+&#x20;   color: #d9b75d;
+&#x20;   font-size: 12px;
+&#x20;   margin-top: 20px;
+}
 
-    .no-results {
-        display: none;
-        text-align: center;
-        color: #e8c875;
-        padding: 25px;
-    }
+.no-results {
+&#x20;   display: none;
+&#x20;   text-align: center;
+&#x20;   color: #e8c875;
+&#x20;   padding: 25px;
+}
 
-    footer {
-        text-align: center;
-        padding: 35px 15px;
-        margin-top: 55px;
-        background: #061610;
-        border-top: 1px solid rgba(218, 183, 93, 0.25);
-    }
+footer {
+&#x20;   text-align: center;
+&#x20;   padding: 40px 15px;
+&#x20;   margin-top: 55px;
+&#x20;   background: #061610;
+&#x20;   border-top: 1px solid rgba(218,183,93,0.25);
+}
 
-    footer p {
-        color: #c4d1c8;
-        font-size: 13px;
-        line-height: 2;
-    }
+footer p {
+&#x20;   color: #c4d1c8;
+&#x20;   font-size: 13px;
+&#x20;   line-height: 2;
+}
 
-    footer .dua {
-        color: #e8c875;
-        font-family: 'Amiri', serif;
-        font-size: 24px;
-        margin-bottom: 12px;
-    }
+footer .dua {
+&#x20;   color: #e8c875;
+&#x20;   font-family: 'Amiri', serif;
+&#x20;   font-size: 26px;
+&#x20;   margin-bottom: 12px;
+}
 
-    @media(max-width: 600px) {
-        header {
-            padding: 45px 15px 35px;
-        }
+.made-by {
+&#x20;   color: #e8c875;
+&#x20;   font-size: 16px;
+&#x20;   margin: 25px 0 12px;
+&#x20;   letter-spacing: 0.5px;
+}
 
-        .bismillah {
-            font-size: 27px;
-        }
+@media(max-width:600px) {
+&#x20;   header {
+&#x20;       padding: 45px 15px 35px;
+&#x20;   }
 
-        .ayah-card {
-            padding: 22px 17px;
-        }
+&#x20;   .bismillah {
+&#x20;       font-size: 27px;
+&#x20;   }
 
-        .arabic {
-            line-height: 2;
-        }
-    }
-</style>
-```
+&#x20;   .ayah-card {
+&#x20;       padding: 22px 17px;
+&#x20;   }
+
+&#x20;   .arabic {
+&#x20;       line-height: 2;
+&#x20;   }
+}
+\</style>
 
 \</head>
 
 \<body>
 
-\<header>     \<div class="bismillah">         بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ     \</div>
+\<header>
+&#x20;   \<div class="bismillah">
+&#x20;       بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+&#x20;   \</div>
 
 ```
 <h1>Quranic Reflections</h1>
 <h2>آیاتِ قرآنی</h2>
-
 <p>Read, Reflect and Find Peace in the Words of Allah</p>
-
 <div class="decoration">☪ ✦ ☪</div>
 ```
 
@@ -252,11 +258,8 @@
 
 <div id="ayahList">
 
-    <!-- AYAH 1 -->
     <article class="ayah-card">
-        <div class="surah-name">
-            SURAH AR-RUM · 30:21
-        </div>
+        <div class="surah-name">SURAH AR-RUM · 30:21</div>
 
         <div class="arabic">
             وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ
@@ -288,11 +291,8 @@
         <div class="reference">Reference: Quran 30:21</div>
     </article>
 
-    <!-- AYAH 2 -->
     <article class="ayah-card">
-        <div class="surah-name">
-            SURAH ASH-SHARH · 94:5–6
-        </div>
+        <div class="surah-name">SURAH ASH-SHARH · 94:5–6</div>
 
         <div class="arabic">
             فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝
@@ -318,11 +318,8 @@
         <div class="reference">Reference: Quran 94:5–6</div>
     </article>
 
-    <!-- AYAH 3 -->
     <article class="ayah-card">
-        <div class="surah-name">
-            SURAH AD-DUHA · 93:5
-        </div>
+        <div class="surah-name">SURAH AD-DUHA · 93:5</div>
 
         <div class="arabic">
             وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ
@@ -346,11 +343,8 @@
         <div class="reference">Reference: Quran 93:5</div>
     </article>
 
-    <!-- AYAH 4 -->
     <article class="ayah-card">
-        <div class="surah-name">
-            SURAH AL-IKHLAS · 112:1–4
-        </div>
+        <div class="surah-name">SURAH AL-IKHLAS · 112:1–4</div>
 
         <div class="arabic">
             قُلْ هُوَ اللَّهُ أَحَدٌ ۝
@@ -390,50 +384,32 @@
 \</main>
 
 \<footer>
-&#x20;   \<div class="dua">
-&#x20;       رَبِّ زِدْنِي عِلْمًا
-&#x20;   \</div>
 
 ```
+<div class="dua">
+    رَبِّ زِدْنِي عِلْمًا
+</div>
+
 <p>
     My Lord, increase me in knowledge. (Quran 20:114)
 </p>
 
 <p style="margin-top:15px;">
-    A humble collection for reading and reflection.
+    A humble collection for reading, learning and reflection.
 </p>
 
-<p style="margin-top:8px;">
+<div class="made-by">
+    Made with ❤️ by Hamza
+</div>
+
+<p>
     © 2026 Quranic Reflections
 </p>
 ```
 
 \</footer>
 
-\<script>
-&#x20;   function searchAyah() {
-&#x20;       const input = document.getElementById("searchInput");
-&#x20;       const filter = input.value.toLowerCase().trim();
+\<script> function searchAyah() {     const input = document.getElementById("searchInput");     const filter = input.value.toLowerCase().trim();     const cards = document.querySelectorAll(".ayah-card");      let visibleCount = 0;      cards.forEach(function(card) {         const text = card.innerText.toLowerCase();          if (text.includes(filter)) {             card.style.display = "block";             visibleCount++;         } else {             card.style.display = "none";         }     });      document.getElementById("noResults").style.display =         visibleCount === 0 ? "block" : "none"; } \</script>
 
-&#x20;       const cards = document.querySelectorAll(".ayah-card");
-&#x20;       let visibleCount = 0;
-
-&#x20;       cards.forEach(function(card) {
-&#x20;           const text = card.innerText.toLowerCase();
-
-&#x20;           if (text.includes(filter)) {
-&#x20;               card.style.display = "block";
-&#x20;               visibleCount++;
-&#x20;           } else {
-&#x20;               card.style.display = "none";
-&#x20;           }
-&#x20;       });
-
-&#x20;       document.getElementById("noResults").style.display =
-&#x20;           visibleCount === 0 ? "block" : "none";
-&#x20;   }
-\</script>
-
-\</body>
-\</html>
+\</body> \</html>
 
