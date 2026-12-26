@@ -1,470 +1,427 @@
+
 <%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quranic Reflections | آیاتِ قرآنی</title>
 
-\<!DOCTYPE html>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-\<html lang="en">
-\<head>
-\<meta charset="UTF-8">
-\<meta name="viewport" content="width=device-width, initial-scale=1.0">
-\<title>Ayat of Hope | آیاتِ امید\</title>
-
-\<link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
-\<link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
-\<link href="[https://fonts.googleapis.com/css2?family=Amiri\:wght@400;700&family=Noto+Nastaliq+Urdu\:wght@400;600&family=DM+Sans\:wght@400;500;600;700&display=swap](https://fonts.googleapis.com/css2?family=Amiri\:wght@400;700\&family=Noto+Nastaliq+Urdu\:wght@400;600\&family=DM+Sans\:wght@400;500;600;700\&display=swap)" rel="stylesheet">
-
-\<style>
-\* {
-&#x20;   box-sizing: border-box;
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-&#x20;   margin: 0;
-&#x20;   background: #fbf8f0;
-&#x20;   color: #24312d;
-&#x20;   font-family: 'DM Sans', sans-serif;
+    font-family: 'Poppins', sans-serif;
+    background: #071c17;
+    color: #f5f1df;
+    min-height: 100vh;
 }
 
-.hero {
-&#x20;   padding: 70px 20px 55px;
-&#x20;   text-align: center;
-&#x20;   color: white;
-&#x20;   background: radial-gradient(circle at 15% 20%, #527e72 0, transparent 32%),
-&#x20;               linear-gradient(135deg, #173d36, #28594c 55%, #8b7650);
+header {
+    text-align: center;
+    padding: 65px 20px 45px;
+    background: linear-gradient(135deg, #0b3025, #071c17);
+    border-bottom: 1px solid rgba(218,183,93,0.3);
 }
 
-.kicker {
-&#x20;   font-size: 12px;
-&#x20;   letter-spacing: 4px;
-&#x20;   text-transform: uppercase;
-&#x20;   color: #e8d3a2;
+.bismillah {
+    font-family: 'Amiri', serif;
+    font-size: 35px;
+    color: #e8c875;
+    margin-bottom: 22px;
+    direction: rtl;
 }
 
-.hero h1 {
-&#x20;   font-family: 'Amiri', serif;
-&#x20;   font-size: clamp(42px, 7vw, 70px);
-&#x20;   margin: 15px 0 0;
-&#x20;   color: #fff4d9;
+header h1 {
+    color: #e8c875;
+    font-size: clamp(30px, 5vw, 48px);
 }
 
-.arabic-title {
-&#x20;   font-family: 'Amiri', serif;
-&#x20;   font-size: 32px;
-&#x20;   color: #f2dfb7;
+header h2 {
+    font-family: 'Amiri', serif;
+    font-size: 30px;
+    margin-top: 8px;
 }
 
-.hero p {
-&#x20;   max-width: 600px;
-&#x20;   margin: 16px auto 0;
-&#x20;   color: #e4eee7;
-&#x20;   line-height: 1.8;
+header p {
+    color: #c2d2c9;
+    margin-top: 15px;
+    font-size: 14px;
 }
 
-.hero-decoration {
-&#x20;   color: #e8d3a2;
-&#x20;   font-size: 22px;
-&#x20;   letter-spacing: 16px;
-&#x20;   margin-top: 25px;
+.decoration {
+    color: #d9b75d;
+    font-size: 24px;
+    margin-top: 20px;
 }
 
 .container {
-&#x20;   max-width: 1050px;
-&#x20;   margin: auto;
-&#x20;   padding: 42px 20px 70px;
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 20px;
 }
 
-.toolbar {
-&#x20;   display: flex;
-&#x20;   gap: 14px;
-&#x20;   align-items: center;
-&#x20;   justify-content: space-between;
-&#x20;   flex-wrap: wrap;
-&#x20;   margin-bottom: 28px;
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
 }
 
-.toolbar h2 {
-&#x20;   font-family: 'Amiri', serif;
-&#x20;   font-size: 30px;
-&#x20;   margin: 0;
-&#x20;   color: #24483e;
+.intro h2 {
+    color: #e8c875;
+    font-size: 25px;
+    margin-bottom: 10px;
 }
 
-.search {
-&#x20;   width: min(100%, 320px);
-&#x20;   padding: 13px 17px;
-&#x20;   border: 1px solid #d8cfba;
-&#x20;   border-radius: 30px;
-&#x20;   background: #fffdf8;
-&#x20;   font: inherit;
-&#x20;   outline: none;
+.intro p {
+    color: #c1d0c8;
+    font-size: 14px;
 }
 
-.search\:focus {
-&#x20;   border-color: #8b7650;
-&#x20;   box-shadow: 0 0 0 3px #b58a4220;
+.search-box {
+    width: 100%;
+    max-width: 550px;
+    display: block;
+    margin: 25px auto 35px;
+    padding: 15px 20px;
+    border-radius: 30px;
+    border: 1px solid #b99b4d;
+    background: #102c23;
+    color: white;
+    outline: none;
+    font-size: 15px;
 }
 
-.grid {
-&#x20;   display: grid;
-&#x20;   grid-template-columns: repeat(2, minmax(0, 1fr));
-&#x20;   gap: 22px;
+.search-box::placeholder {
+    color: #aebdb4;
 }
 
-.card {
-&#x20;   \--accent: #4c7869;
-&#x20;   \--tint: #e8f0e9;
-&#x20;   background: #fffefa;
-&#x20;   border: 1px solid #e8e0d0;
-&#x20;   border-radius: 22px;
-&#x20;   overflow: hidden;
-&#x20;   box-shadow: 0 12px 30px #27382b0d;
+.ayah-card {
+    background: linear-gradient(145deg, #12372b, #0c281f);
+    border: 1px solid rgba(218,183,93,0.35);
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 28px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+    transition: transform 0.3s, border-color 0.3s;
 }
 
-.card::before {
-&#x20;   content: "";
-&#x20;   height: 6px;
-&#x20;   display: block;
-&#x20;   background: var(--accent);
+.ayah-card:hover {
+    transform: translateY(-4px);
+    border-color: #e8c875;
 }
 
-.card-head {
-&#x20;   display: flex;
-&#x20;   justify-content: space-between;
-&#x20;   gap: 12px;
-&#x20;   align-items: center;
-&#x20;   padding: 20px 24px 0;
-}
-
-.ref {
-&#x20;   font-size: 12px;
-&#x20;   font-weight: 700;
-&#x20;   letter-spacing: 1.3px;
-&#x20;   color: var(--accent);
-}
-
-.tag {
-&#x20;   font-size: 11px;
-&#x20;   background: var(--tint);
-&#x20;   color: var(--accent);
-&#x20;   padding: 7px 11px;
-&#x20;   border-radius: 20px;
-}
-
-.verse {
-&#x20;   padding: 22px 25px 18px;
-&#x20;   text-align: center;
-&#x20;   background: linear-gradient(180deg, var(--tint), #fffefa 90%);
+.surah-name {
+    color: #e8c875;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
 }
 
 .arabic {
-&#x20;   font-family: 'Amiri', serif;
-&#x20;   font-size: clamp(28px, 3.4vw, 39px);
-&#x20;   line-height: 2.05;
-&#x20;   color: #263c34;
-&#x20;   direction: rtl;
-}
-
-.translations {
-&#x20;   padding: 5px 25px 24px;
+    font-family: 'Amiri', serif;
+    direction: rtl;
+    text-align: center;
+    font-size: clamp(27px, 4vw, 39px);
+    line-height: 2.1;
+    color: #fff4d4;
+    margin: 15px 0 25px;
 }
 
 .translation {
-&#x20;   padding-top: 17px;
-&#x20;   margin-top: 15px;
-&#x20;   border-top: 1px solid #eee8dc;
+    border-top: 1px solid rgba(218,183,93,0.22);
+    padding-top: 18px;
+    margin-top: 18px;
 }
 
 .translation h3 {
-&#x20;   font-size: 11px;
-&#x20;   letter-spacing: 1.5px;
-&#x20;   text-transform: uppercase;
-&#x20;   color: var(--accent);
-&#x20;   margin: 0 0 8px;
+    color: #e8c875;
+    font-size: 15px;
+    margin-bottom: 10px;
 }
 
 .translation p {
-&#x20;   font-size: 14px;
-&#x20;   line-height: 1.85;
-&#x20;   color: #4e5c55;
-&#x20;   margin: 0;
+    color: #e0e9e2;
+    font-size: 14px;
+    line-height: 1.9;
 }
 
-.translation .urdu {
-&#x20;   font-family: 'Noto Nastaliq Urdu', serif;
-&#x20;   font-size: 17px;
-&#x20;   line-height: 2.35;
-&#x20;   text-align: right;
-&#x20;   direction: rtl;
-&#x20;   color: #35453e;
+.urdu {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    direction: rtl;
+    text-align: right;
+    font-size: 19px !important;
+    line-height: 2.5 !important;
 }
 
-.card\:nth-child(2) {
-&#x20;   \--accent: #a45e69;
-&#x20;   \--tint: #f7e9eb;
+.reference {
+    text-align: right;
+    color: #d9b75d;
+    font-size: 12px;
+    margin-top: 20px;
 }
 
-.card\:nth-child(3) {
-&#x20;   \--accent: #8b7041;
-&#x20;   \--tint: #f5efdf;
-}
-
-.card\:nth-child(4) {
-&#x20;   \--accent: #5876a0;
-&#x20;   \--tint: #eaf0f8;
-}
-
-.card\:nth-child(5) {
-&#x20;   \--accent: #77704d;
-&#x20;   \--tint: #f0efdf;
-}
-
-.note {
-&#x20;   text-align: center;
-&#x20;   color: #7b817a;
-&#x20;   font-size: 12px;
-&#x20;   line-height: 1.8;
-&#x20;   margin: 28px auto 0;
-&#x20;   max-width: 700px;
+.no-results {
+    display: none;
+    text-align: center;
+    color: #e8c875;
+    padding: 25px;
 }
 
 footer {
-&#x20;   text-align: center;
-&#x20;   background: #183b34;
-&#x20;   color: #e8eee8;
-&#x20;   padding: 35px 18px;
-}
-
-.footer-arabic {
-&#x20;   font-family: 'Amiri', serif;
-&#x20;   color: #f0d9a4;
-&#x20;   font-size: 28px;
+    text-align: center;
+    padding: 40px 15px;
+    margin-top: 55px;
+    background: #061610;
+    border-top: 1px solid rgba(218,183,93,0.25);
 }
 
 footer p {
-&#x20;   font-size: 13px;
-&#x20;   color: #d1ddd5;
-&#x20;   margin: 8px 0;
+    color: #c4d1c8;
+    font-size: 13px;
+    line-height: 2;
 }
 
-.credit {
-&#x20;   margin-top: 20px;
-&#x20;   color: #f0d9a4;
+footer .dua {
+    color: #e8c875;
+    font-family: 'Amiri', serif;
+    font-size: 26px;
+    margin-bottom: 12px;
 }
 
-@media(max-width: 720px) {
-&#x20;   .grid {
-&#x20;       grid-template-columns: 1fr;
-&#x20;   }
-
-&#x20;   .hero {
-&#x20;       padding: 55px 18px 45px;
-&#x20;   }
-
-&#x20;   .container {
-&#x20;       padding-top: 30px;
-&#x20;   }
-
-&#x20;   .card-head {
-&#x20;       padding-left: 19px;
-&#x20;       padding-right: 19px;
-&#x20;   }
-
-&#x20;   .verse {
-&#x20;       padding-left: 18px;
-&#x20;       padding-right: 18px;
-&#x20;   }
-
-&#x20;   .translations {
-&#x20;       padding-left: 20px;
-&#x20;       padding-right: 20px;
-&#x20;   }
+.made-by {
+    color: #e8c875;
+    font-size: 16px;
+    margin: 25px 0 12px;
+    letter-spacing: 0.5px;
 }
-\</style>
 
-\</head>
+@media (max-width: 600px) {
+    header {
+        padding: 45px 15px 35px;
+    }
 
-\<body>
+    .bismillah {
+        font-size: 27px;
+    }
 
-\<header class="hero">
-&#x20;   \<div class="kicker">A Moment of Reflection\</div>
-&#x20;   \<h1>Ayat of Hope\</h1>
-&#x20;   \<div class="arabic-title">آیاتِ امید\</div>
-&#x20;   \<p>Pause, read, and reflect. A collection of beautiful Quranic verses with English and Urdu meanings.\</p>
-&#x20;   \<div class="hero-decoration">✦ ۞ ✦\</div>
-\</header>
+    .ayah-card {
+        padding: 22px 17px;
+    }
 
-\<main class="container">
+    .arabic {
+        line-height: 2;
+    }
+}
+</style>
+</head>
 
-```
-<div class="toolbar">
-    <h2>Words That Bring Peace</h2>
+<body>
+
+<header>
+    <div class="bismillah">
+        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+    </div>
+
+    <h1>Quranic Reflections</h1>
+    <h2>آیاتِ قرآنی</h2>
+    <p>Read, Reflect and Find Peace in the Words of Allah</p>
+    <div class="decoration">☪ ✦ ☪</div>
+</header>
+
+<main class="container">
+
+    <section class="intro">
+        <h2>Beautiful Verses of the Holy Quran</h2>
+        <p>Explore selected verses with their English and Urdu meanings.</p>
+    </section>
+
     <input
-        class="search"
-        id="search"
-        type="search"
-        placeholder="Search by Surah or reference..."
-        aria-label="Search verses">
-</div>
+        type="text"
+        id="searchInput"
+        class="search-box"
+        placeholder="Search Surah or Ayah..."
+        onkeyup="searchAyah()"
+        aria-label="Search Quran verses">
 
-<section class="grid" id="verses">
+    <div id="ayahList">
 
-    <article class="card">
-        <div class="card-head">
-            <span class="ref">AL-BAQARAH · 2:286</span>
-            <span class="tag">Strength</span>
-        </div>
+        <article class="ayah-card">
+            <div class="surah-name">SURAH AR-RUM · 30:21</div>
 
-        <div class="verse">
             <div class="arabic">
-                لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا
-            </div>
-        </div>
-
-        <div class="translations">
-            <div class="translation">
-                <h3>English Meaning</h3>
-                <p>Allah does not burden a soul beyond what it can bear.</p>
+                وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ
+                أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم
+                مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ
+                لِّقَوْمٍ يَتَفَكَّرُونَ
             </div>
 
             <div class="translation">
-                <h3>اردو مفہوم</h3>
-                <p class="urdu">اللہ کسی جان پر اس کی طاقت سے بڑھ کر بوجھ نہیں ڈالتا۔</p>
+                <h3>English Translation</h3>
+                <p>
+                    And among His signs is that He created for you spouses
+                    from among yourselves so that you may find comfort in
+                    them, and He placed between you affection and mercy.
+                    Indeed, in that are signs for people who reflect.
+                </p>
             </div>
-        </div>
-    </article>
 
-    <article class="card">
-        <div class="card-head">
-            <span class="ref">AR-RA'D · 13:28</span>
-            <span class="tag">Peace</span>
-        </div>
+            <div class="translation">
+                <h3>اردو ترجمہ</h3>
+                <p class="urdu">
+                    اور اُس کی نشانیوں میں سے ہے کہ اُس نے تمہارے لیے
+                    تم ہی میں سے جوڑے پیدا کیے تاکہ تم اُن سے سکون حاصل
+                    کرو، اور اُس نے تمہارے درمیان محبت اور رحمت رکھ دی۔
+                    بے شک اس میں غور و فکر کرنے والوں کے لیے نشانیاں ہیں۔
+                </p>
+            </div>
 
-        <div class="verse">
+            <div class="reference">Reference: Quran 30:21</div>
+        </article>
+
+        <article class="ayah-card">
+            <div class="surah-name">SURAH ASH-SHARH · 94:5–6</div>
+
             <div class="arabic">
-                أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ
-            </div>
-        </div>
-
-        <div class="translations">
-            <div class="translation">
-                <h3>English Meaning</h3>
-                <p>Surely, in the remembrance of Allah do hearts find comfort.</p>
+                فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝
+                إِنَّ مَعَ الْعُسْرِ يُسْرًا
             </div>
 
             <div class="translation">
-                <h3>اردو مفہوم</h3>
-                <p class="urdu">خبردار! اللہ کے ذکر ہی سے دلوں کو اطمینان حاصل ہوتا ہے۔</p>
+                <h3>English Translation</h3>
+                <p>
+                    For indeed, with hardship comes ease.
+                    Indeed, with hardship comes ease.
+                </p>
             </div>
-        </div>
-    </article>
 
-    <article class="card">
-        <div class="card-head">
-            <span class="ref">AZ-ZUMAR · 39:53</span>
-            <span class="tag">Mercy</span>
-        </div>
+            <div class="translation">
+                <h3>اردو ترجمہ</h3>
+                <p class="urdu">
+                    پس بے شک مشکل کے ساتھ آسانی ہے۔
+                    یقیناً مشکل کے ساتھ آسانی ہے۔
+                </p>
+            </div>
 
-        <div class="verse">
+            <div class="reference">Reference: Quran 94:5–6</div>
+        </article>
+
+        <article class="ayah-card">
+            <div class="surah-name">SURAH AD-DUHA · 93:5</div>
+
             <div class="arabic">
-                لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ
-            </div>
-        </div>
-
-        <div class="translations">
-            <div class="translation">
-                <h3>English Meaning</h3>
-                <p>Do not despair of the mercy of Allah.</p>
+                وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ
             </div>
 
             <div class="translation">
-                <h3>اردو مفہوم</h3>
-                <p class="urdu">اللہ کی رحمت سے ناامید نہ ہو۔</p>
+                <h3>English Translation</h3>
+                <p>
+                    And your Lord is going to give you, and you will be satisfied.
+                </p>
             </div>
-        </div>
-    </article>
 
-    <article class="card">
-        <div class="card-head">
-            <span class="ref">AT-TALAQ · 65:3</span>
-            <span class="tag">Trust</span>
-        </div>
+            <div class="translation">
+                <h3>اردو ترجمہ</h3>
+                <p class="urdu">
+                    اور عنقریب آپ کا رب آپ کو اتنا عطا فرمائے گا
+                    کہ آپ خوش ہو جائیں گے۔
+                </p>
+            </div>
 
-        <div class="verse">
+            <div class="reference">Reference: Quran 93:5</div>
+        </article>
+
+        <article class="ayah-card">
+            <div class="surah-name">SURAH AL-IKHLAS · 112:1–4</div>
+
             <div class="arabic">
-                وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ
-            </div>
-        </div>
-
-        <div class="translations">
-            <div class="translation">
-                <h3>English Meaning</h3>
-                <p>Whoever puts their trust in Allah, then He is sufficient for them.</p>
+                قُلْ هُوَ اللَّهُ أَحَدٌ ۝
+                اللَّهُ الصَّمَدُ ۝
+                لَمْ يَلِدْ وَلَمْ يُولَدْ ۝
+                وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ
             </div>
 
             <div class="translation">
-                <h3>اردو مفہوم</h3>
-                <p class="urdu">اور جو اللہ پر بھروسا کرے تو وہ اس کے لیے کافی ہے۔</p>
-            </div>
-        </div>
-    </article>
-
-    <article class="card">
-        <div class="card-head">
-            <span class="ref">ASH-SHARH · 94:5–6</span>
-            <span class="tag">Hope</span>
-        </div>
-
-        <div class="verse">
-            <div class="arabic">
-                فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا
-            </div>
-        </div>
-
-        <div class="translations">
-            <div class="translation">
-                <h3>English Meaning</h3>
-                <p>So, surely with hardship comes ease. Surely with hardship comes ease.</p>
+                <h3>English Translation</h3>
+                <p>
+                    Say, He is Allah, the One. Allah, the Eternal Refuge.
+                    He neither begets nor is born, nor is there to Him
+                    any equivalent.
+                </p>
             </div>
 
             <div class="translation">
-                <h3>اردو مفہوم</h3>
-                <p class="urdu">پس بے شک مشکل کے ساتھ آسانی ہے۔ یقیناً مشکل کے ساتھ آسانی ہے۔</p>
+                <h3>اردو ترجمہ</h3>
+                <p class="urdu">
+                    کہہ دیجیے: وہ اللہ ایک ہے۔ اللہ بے نیاز ہے۔
+                    نہ اُس نے کسی کو جنا اور نہ وہ جنا گیا۔
+                    اور کوئی بھی اُس کے برابر نہیں۔
+                </p>
             </div>
-        </div>
-    </article>
 
-</section>
+            <div class="reference">Reference: Quran 112:1–4</div>
+        </article>
 
-<p class="note">
-    Translations are presented as concise meanings for reflection.
-    For recitation, memorisation, or detailed study, please refer to a trusted Quran text and recognised translation.
-</p>
-```
+    </div>
 
-\</main>
+    <div id="noResults" class="no-results">
+        No matching verses found.
+    </div>
 
-\<footer>     \<div class="footer-arabic">         رَبِّ زِدْنِي عِلْمًا     \</div>
+</main>
 
-```
-<p>My Lord, increase me in knowledge. · Quran 20:114</p>
-<p class="credit">Made with ❤️ by Hamza</p>
-<p>© 2026 Ayat of Hope</p>
-```
+<footer>
+    <div class="dua">
+        رَبِّ زِدْنِي عِلْمًا
+    </div>
 
-\</footer>
+    <p>
+        My Lord, increase me in knowledge. (Quran 20:114)
+    </p>
 
-\<script>
-const search = document.getElementById("search");
-const cards = document.querySelectorAll(".card");
+    <p style="margin-top: 15px;">
+        A humble collection for reading, learning and reflection.
+    </p>
 
-search.addEventListener("input", function() {
-&#x20;   const query = search.value.trim().toLowerCase();
+    <div class="made-by">
+        Made with ❤️ by Hamza
+    </div>
 
-&#x20;   cards.forEach(function(card) {
-&#x20;       card.hidden = !card.innerText.toLowerCase().includes(query);
-&#x20;   });
-});
-\</script>
+    <p>
+        © 2026 Quranic Reflections
+    </p>
+</footer>
 
-\</body>
-\</html>
+<script>
+function searchAyah() {
+    const input = document.getElementById("searchInput");
+    const filter = input.value.toLowerCase().trim();
+    const cards = document.querySelectorAll(".ayah-card");
+
+    let visibleCount = 0;
+
+    cards.forEach(function(card) {
+        const text = card.innerText.toLowerCase();
+
+        if (text.includes(filter)) {
+            card.style.display = "block";
+            visibleCount++;
+        } else {
+            card.style.display = "none";
+        }
+    });
+
+    document.getElementById("noResults").style.display =
+        visibleCount === 0 ? "block" : "none";
+}
+</script>
+
+</body>
+</html>
 
