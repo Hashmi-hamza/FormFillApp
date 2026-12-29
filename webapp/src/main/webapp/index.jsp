@@ -253,7 +253,7 @@ footer .dua {
     <div id="ayahList">
 
         <article class="ayah-card">
-            <div class="surah-name">SURAH AR-RUM · 30:21</div>
+            <div class="surah-name">SURAH AR-RUM- · 30:21</div>
 
             <div class="arabic">
                 وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ
