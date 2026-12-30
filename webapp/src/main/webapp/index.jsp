@@ -1,427 +1,73 @@
-
-<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quranic Reflectionss!!! | آیاتِ قرآنی</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quran Verses</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Noto+Nastaliq+Urdu&family=Literata&display=swap" rel="stylesheet">
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #071c17;
-    color: #f5f1df;
-    min-height: 100vh;
-}
-
-header {
-    text-align: center;
-    padding: 65px 20px 45px;
-    background: linear-gradient(135deg, #0b3025, #071c17);
-    border-bottom: 1px solid rgba(218,183,93,0.3);
-}
-
-.bismillah {
-    font-family: 'Amiri', serif;
-    font-size: 35px;
-    color: #e8c875;
-    margin-bottom: 22px;
-    direction: rtl;
-}
-
-header h1 {
-    color: #e8c875;
-    font-size: clamp(30px, 5vw, 48px);
-}
-
-header h2 {
-    font-family: 'Amiri', serif;
-    font-size: 30px;
-    margin-top: 8px;
-}
-
-header p {
-    color: #c2d2c9;
-    margin-top: 15px;
-    font-size: 14px;
-}
-
-.decoration {
-    color: #d9b75d;
-    font-size: 24px;
-    margin-top: 20px;
-}
-
-.container {
-    max-width: 1050px;
-    margin: 35px auto;
-    padding: 0 20px;
-}
-
-.intro {
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.intro h2 {
-    color: #e8c875;
-    font-size: 25px;
-    margin-bottom: 10px;
-}
-
-.intro p {
-    color: #c1d0c8;
-    font-size: 14px;
-}
-
-.search-box {
-    width: 100%;
-    max-width: 550px;
-    display: block;
-    margin: 25px auto 35px;
-    padding: 15px 20px;
-    border-radius: 30px;
-    border: 1px solid #b99b4d;
-    background: #102c23;
-    color: white;
-    outline: none;
-    font-size: 15px;
-}
-
-.search-box::placeholder {
-    color: #aebdb4;
-}
-
-.ayah-card {
-    background: linear-gradient(145deg, #12372b, #0c281f);
-    border: 1px solid rgba(218,183,93,0.35);
-    border-radius: 18px;
-    padding: 30px;
-    margin-bottom: 28px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.18);
-    transition: transform 0.3s, border-color 0.3s;
-}
-
-.ayah-card:hover {
-    transform: translateY(-4px);
-    border-color: #e8c875;
-}
-
-.surah-name {
-    color: #e8c875;
-    font-size: 14px;
-    font-weight: 600;
-    letter-spacing: 1px;
-    margin-bottom: 22px;
-}
-
-.arabic {
-    font-family: 'Amiri', serif;
-    direction: rtl;
-    text-align: center;
-    font-size: clamp(27px, 4vw, 39px);
-    line-height: 2.1;
-    color: #fff4d4;
-    margin: 15px 0 25px;
-}
-
-.translation {
-    border-top: 1px solid rgba(218,183,93,0.22);
-    padding-top: 18px;
-    margin-top: 18px;
-}
-
-.translation h3 {
-    color: #e8c875;
-    font-size: 15px;
-    margin-bottom: 10px;
-}
-
-.translation p {
-    color: #e0e9e2;
-    font-size: 14px;
-    line-height: 1.9;
-}
-
-.urdu {
-    font-family: 'Noto Nastaliq Urdu', serif;
-    direction: rtl;
-    text-align: right;
-    font-size: 19px !important;
-    line-height: 2.5 !important;
-}
-
-.reference {
-    text-align: right;
-    color: #d9b75d;
-    font-size: 12px;
-    margin-top: 20px;
-}
-
-.no-results {
-    display: none;
-    text-align: center;
-    color: #e8c875;
-    padding: 25px;
-}
-
-footer {
-    text-align: center;
-    padding: 40px 15px;
-    margin-top: 55px;
-    background: #061610;
-    border-top: 1px solid rgba(218,183,93,0.25);
-}
-
-footer p {
-    color: #c4d1c8;
-    font-size: 13px;
-    line-height: 2;
-}
-
-footer .dua {
-    color: #e8c875;
-    font-family: 'Amiri', serif;
-    font-size: 26px;
-    margin-bottom: 12px;
-}
-
-.made-by {
-    color: #e8c875;
-    font-size: 16px;
-    margin: 25px 0 12px;
-    letter-spacing: 0.5px;
-}
-
-@media (max-width: 600px) {
-    header {
-        padding: 45px 15px 35px;
-    }
-
-    .bismillah {
-        font-size: 27px;
-    }
-
-    .ayah-card {
-        padding: 22px 17px;
-    }
-
-    .arabic {
-        line-height: 2;
-    }
-}
+  :root { --bg:#eef5f2; --card:#fff; --ink:#14302b; --accent:#0f6b5c; --gold:#b8892d; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0d1f1c; --card:#142c28; --ink:#e6f0ed; --accent:#6fc9b5; --gold:#dcb45e; }
+  }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:Literata, Georgia, serif; }
+  header { background:#0f4f45; color:#fff; text-align:center; padding:36px 16px; border-bottom:4px solid var(--gold); }
+  header h1 { margin:0; font:400 2.4rem/1.8 'Amiri Quran', serif; }
+  main { max-width:720px; margin:auto; padding:16px; }
+  h2 { color:var(--accent); text-align:center; margin-top:32px; }
+  .ayah { background:var(--card); border-radius:14px; padding:20px; margin:14px 0; border-right:5px solid var(--gold); }
+  .ar { font:400 1.9rem/2.4 'Amiri Quran', serif; margin:0; }
+  .ur { font:400 1.1rem/2.6 'Noto Nastaliq Urdu', serif; margin:8px 0; }
+  .en { line-height:1.6; margin:0; }
+  .num { color:var(--gold); font-size:.85rem; }
+  footer { text-align:center; padding:24px; font-size:.8rem; opacity:.75; }
 </style>
 </head>
-
 <body>
-
-<header>
-    <div class="bismillah">
-        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
-    </div>
-
-    <h1>-Quranic Reflections- !</h1>
-    <h2>آیاتِ قرآنی</h2>
-    <p>Read, Reflect and Find Peace in the Words of Allah</p>
-    <div class="decoration">☪ ✦ ☪</div>
-</header>
-
-<main class="container">
-
-    <section class="intro">
-        <h2>Beautiful Verses of the Holy Quran</h2>
-        <p>Explore selected verses with their English and Urdu meanings.</p>
+<%!
+  static class Ayah {
+    final String ar, ur, en;
+    Ayah(String ar, String ur, String en) { this.ar = ar; this.ur = ur; this.en = en; }
+  }
+%>
+<%
+  String[] names = { "Surah Al-Fatiha", "Surah Al-Ikhlas" };
+  Ayah[][] surahs = {
+    {
+      new Ayah("بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ", "شروع الله کا نام لے کر جو بڑا مہربان نہایت رحم والا ہے", "In the name of Allah, the Beneficent, the Merciful."),
+      new Ayah("ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ", "سب طرح کی تعریف خدا ہی کو (سزاوار) ہے جو تمام مخلوقات کا پروردگار ہے", "Praise be to Allah, Lord of the Worlds,"),
+      new Ayah("ٱلرَّحْمَٰنِ ٱلرَّحِيمِ", "بڑا مہربان نہایت رحم والا", "The Beneficent, the Merciful."),
+      new Ayah("مَٰلِكِ يَوْمِ ٱلدِّينِ", "انصاف کے دن کا حاکم", "Owner of the Day of Judgment,"),
+      new Ayah("إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", "(اے پروردگار) ہم تیری ہی عبادت کرتے ہیں اور تجھ ہی سے مدد مانگتے ہیں", "Thee (alone) we worship; Thee (alone) we ask for help."),
+      new Ayah("ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "ہم کو سیدھے رستے چلا", "Show us the straight path,"),
+      new Ayah("صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ", "ان لوگوں کے رستے جن پر تو اپنا فضل وکرم کرتا رہا نہ ان کے جن پر غصے ہوتا رہا اور نہ گمراہوں کے", "The path of those whom Thou hast favoured; not (the path) of those who earn Thine anger nor of those who go astray.")
+    },
+    {
+      new Ayah("قُلْ هُوَ ٱللَّهُ أَحَدٌ", "کہو کہ وہ (ذات پاک جس کا نام) الله (ہے) ایک ہے", "Say: He is Allah, the One!"),
+      new Ayah("ٱللَّهُ ٱلصَّمَدُ", "معبود برحق جو بےنیاز ہے", "Allah, the eternally Besought of all!"),
+      new Ayah("لَمْ يَلِدْ وَلَمْ يُولَدْ", "نہ کسی کا باپ ہے اور نہ کسی کا بیٹا", "He begetteth not nor was begotten."),
+      new Ayah("وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ", "اور کوئی اس کا ہمسر نہیں", "And there is none comparable unto Him.")
+    }
+  };
+%>
+<header><h1 lang="ar" dir="rtl">القرآن الكريم</h1><p>Arabic with Urdu and English translation</p></header>
+<main>
+<% for (int s = 0; s < surahs.length; s++) { %>
+  <h2><%= names[s] %></h2>
+  <% for (int i = 0; i < surahs[s].length; i++) { Ayah a = surahs[s][i]; %>
+    <section class="ayah">
+      <span class="num">Ayah <%= i + 1 %></span>
+      <p class="ar" lang="ar" dir="rtl"><%= a.ar %></p>
+      <p class="ur" lang="ur" dir="rtl"><%= a.ur %></p>
+      <p class="en"><%= a.en %></p>
     </section>
-
-    <input
-        type="text"
-        id="searchInput"
-        class="search-box"
-        placeholder="Search Surah or Ayah..."
-        onkeyup="searchAyah()"
-        aria-label="Search Quran verses">
-
-    <div id="ayahList">
-
-        <article class="ayah-card">
-            <div class="surah-name">SURAH AR-Rum- · 30:21</div>
-
-            <div class="arabic">
-                وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ
-                أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم
-                مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ
-                لِّقَوْمٍ يَتَفَكَّرُونَ
-            </div>
-
-            <div class="translation">
-                <h3>English Translation</h3>
-                <p>
-                    And among His signs is that He created for you spouses
-                    from among yourselves so that you may find comfort in
-                    them, and He placed between you affection and mercy.
-                    Indeed, in that are signs for people who reflect.
-                </p>
-            </div>
-
-            <div class="translation">
-                <h3>اردو ترجمہ</h3>
-                <p class="urdu">
-                    اور اُس کی نشانیوں میں سے ہے کہ اُس نے تمہارے لیے
-                    تم ہی میں سے جوڑے پیدا کیے تاکہ تم اُن سے سکون حاصل
-                    کرو، اور اُس نے تمہارے درمیان محبت اور رحمت رکھ دی۔
-                    بے شک اس میں غور و فکر کرنے والوں کے لیے نشانیاں ہیں۔
-                </p>
-            </div>
-
-            <div class="reference">Reference: Quran 30:21</div>
-        </article>
-
-        <article class="ayah-card">
-            <div class="surah-name">SURAH ASH-SHARH · 94:5–6</div>
-
-            <div class="arabic">
-                فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝
-                إِنَّ مَعَ الْعُسْرِ يُسْرًا
-            </div>
-
-            <div class="translation">
-                <h3>English Translation</h3>
-                <p>
-                    For indeed, with hardship comes ease.
-                    Indeed, with hardship comes ease.
-                </p>
-            </div>
-
-            <div class="translation">
-                <h3>اردو ترجمہ</h3>
-                <p class="urdu">
-                    پس بے شک مشکل کے ساتھ آسانی ہے۔
-                    یقیناً مشکل کے ساتھ آسانی ہے۔
-                </p>
-            </div>
-
-            <div class="reference">Reference: Quran 94:5–6</div>
-        </article>
-
-        <article class="ayah-card">
-            <div class="surah-name">SURAH AD-DUHA · 93:5</div>
-
-            <div class="arabic">
-                وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ
-            </div>
-
-            <div class="translation">
-                <h3>English Translation</h3>
-                <p>
-                    And your Lord is going to give you, and you will be satisfied.
-                </p>
-            </div>
-
-            <div class="translation">
-                <h3>اردو ترجمہ</h3>
-                <p class="urdu">
-                    اور عنقریب آپ کا رب آپ کو اتنا عطا فرمائے گا
-                    کہ آپ خوش ہو جائیں گے۔
-                </p>
-            </div>
-
-            <div class="reference">Reference: Quran 93:5</div>
-        </article>
-
-        <article class="ayah-card">
-            <div class="surah-name">SURAH AL-IKHLAS · 112:1–4</div>
-
-            <div class="arabic">
-                قُلْ هُوَ اللَّهُ أَحَدٌ ۝
-                اللَّهُ الصَّمَدُ ۝
-                لَمْ يَلِدْ وَلَمْ يُولَدْ ۝
-                وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ
-            </div>
-
-            <div class="translation">
-                <h3>English Translation</h3>
-                <p>
-                    Say, He is Allah, the One. Allah, the Eternal Refuge.
-                    He neither begets nor is born, nor is there to Him
-                    any equivalent.
-                </p>
-            </div>
-
-            <div class="translation">
-                <h3>اردو ترجمہ</h3>
-                <p class="urdu">
-                    کہہ دیجیے: وہ اللہ ایک ہے۔ اللہ بے نیاز ہے۔
-                    نہ اُس نے کسی کو جنا اور نہ وہ جنا گیا۔
-                    اور کوئی بھی اُس کے برابر نہیں۔
-                </p>
-            </div>
-
-            <div class="reference">Reference: Quran 112:1–4</div>
-        </article>
-
-    </div>
-
-    <div id="noResults" class="no-results">
-        No matching verses found.
-    </div>
-
+  <% } %>
+<% } %>
 </main>
-
 <footer>
-    <div class="dua">
-        رَبِّ زِدْنِي عِلْمًا
-    </div>
-
-    <p>
-        My Lord, increase me in knowledge. (Quran 20:114)
-    </p>
-
-    <p style="margin-top: 15px;">
-        A humble collection for reading, learning and reflection.
-    </p>
-
-    <div class="made-by">
-        Made with ❤️ by Hamza
-    </div>
-
-    <p>
-        © 2026 Quranic Reflections
-    </p>
+  Urdu: Fateh Muhammad Jalandhari. English: M. M. Pickthall.<br>
+  Served by <%= application.getServerInfo() %> at <%= new java.util.Date() %>
 </footer>
-
-<script>
-function searchAyah() {
-    const input = document.getElementById("searchInput");
-    const filter = input.value.toLowerCase().trim();
-    const cards = document.querySelectorAll(".ayah-card");
-
-    let visibleCount = 0;
-
-    cards.forEach(function(card) {
-        const text = card.innerText.toLowerCase();
-
-        if (text.includes(filter)) {
-            card.style.display = "block";
-            visibleCount++;
-        } else {
-            card.style.display = "none";
-        }
-    });
-
-    document.getElementById("noResults").style.display =
-        visibleCount === 0 ? "block" : "none";
-}
-</script>
-
 </body>
 </html>
-
