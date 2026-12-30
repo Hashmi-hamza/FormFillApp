@@ -1,73 +1,188 @@
-<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quran Verses</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Noto+Nastaliq+Urdu&family=Literata&display=swap" rel="stylesheet">
-<style>
-  :root { --bg:#eef5f2; --card:#fff; --ink:#14302b; --accent:#0f6b5c; --gold:#b8892d; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0d1f1c; --card:#142c28; --ink:#e6f0ed; --accent:#6fc9b5; --gold:#dcb45e; }
-  }
-  body { margin:0; background:var(--bg); color:var(--ink); font-family:Literata, Georgia, serif; }
-  header { background:#0f4f45; color:#fff; text-align:center; padding:36px 16px; border-bottom:4px solid var(--gold); }
-  header h1 { margin:0; font:400 2.4rem/1.8 'Amiri Quran', serif; }
-  main { max-width:720px; margin:auto; padding:16px; }
-  h2 { color:var(--accent); text-align:center; margin-top:32px; }
-  .ayah { background:var(--card); border-radius:14px; padding:20px; margin:14px 0; border-right:5px solid var(--gold); }
-  .ar { font:400 1.9rem/2.4 'Amiri Quran', serif; margin:0; }
-  .ur { font:400 1.1rem/2.6 'Noto Nastaliq Urdu', serif; margin:8px 0; }
-  .en { line-height:1.6; margin:0; }
-  .num { color:var(--gold); font-size:.85rem; }
-  footer { text-align:center; padding:24px; font-size:.8rem; opacity:.75; }
-</style>
-</head>
-<body>
-<%!
-  static class Ayah {
-    final String ar, ur, en;
-    Ayah(String ar, String ur, String en) { this.ar = ar; this.ur = ur; this.en = en; }
-  }
-%>
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
 <%
-  String[] names = { "Surah Al-Fatiha", "Surah Al-Ikhlas" };
-  Ayah[][] surahs = {
-    {
-      new Ayah("بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ", "شروع الله کا نام لے کر جو بڑا مہربان نہایت رحم والا ہے", "In the name of Allah, the Beneficent, the Merciful."),
-      new Ayah("ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ", "سب طرح کی تعریف خدا ہی کو (سزاوار) ہے جو تمام مخلوقات کا پروردگار ہے", "Praise be to Allah, Lord of the Worlds,"),
-      new Ayah("ٱلرَّحْمَٰنِ ٱلرَّحِيمِ", "بڑا مہربان نہایت رحم والا", "The Beneficent, the Merciful."),
-      new Ayah("مَٰلِكِ يَوْمِ ٱلدِّينِ", "انصاف کے دن کا حاکم", "Owner of the Day of Judgment,"),
-      new Ayah("إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", "(اے پروردگار) ہم تیری ہی عبادت کرتے ہیں اور تجھ ہی سے مدد مانگتے ہیں", "Thee (alone) we worship; Thee (alone) we ask for help."),
-      new Ayah("ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "ہم کو سیدھے رستے چلا", "Show us the straight path,"),
-      new Ayah("صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ", "ان لوگوں کے رستے جن پر تو اپنا فضل وکرم کرتا رہا نہ ان کے جن پر غصے ہوتا رہا اور نہ گمراہوں کے", "The path of those whom Thou hast favoured; not (the path) of those who earn Thine anger nor of those who go astray.")
-    },
-    {
-      new Ayah("قُلْ هُوَ ٱللَّهُ أَحَدٌ", "کہو کہ وہ (ذات پاک جس کا نام) الله (ہے) ایک ہے", "Say: He is Allah, the One!"),
-      new Ayah("ٱللَّهُ ٱلصَّمَدُ", "معبود برحق جو بےنیاز ہے", "Allah, the eternally Besought of all!"),
-      new Ayah("لَمْ يَلِدْ وَلَمْ يُولَدْ", "نہ کسی کا باپ ہے اور نہ کسی کا بیٹا", "He begetteth not nor was begotten."),
-      new Ayah("وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ", "اور کوئی اس کا ہمسر نہیں", "And there is none comparable unto Him.")
-    }
-  };
+    String appName = "Shifu DevOps WebApp";
+    String environment = "AWS EKS";
+    String deploymentStatus = "Running Successfully";
+    String version = "2.0";
 %>
-<header><h1 lang="ar" dir="rtl">القرآن الكريم</h1><p>Arabic with Urdu and English translation</p></header>
-<main>
-<% for (int s = 0; s < surahs.length; s++) { %>
-  <h2><%= names[s] %></h2>
-  <% for (int i = 0; i < surahs[s].length; i++) { Ayah a = surahs[s][i]; %>
-    <section class="ayah">
-      <span class="num">Ayah <%= i + 1 %></span>
-      <p class="ar" lang="ar" dir="rtl"><%= a.ar %></p>
-      <p class="ur" lang="ur" dir="rtl"><%= a.ur %></p>
-      <p class="en"><%= a.en %></p>
-    </section>
-  <% } %>
-<% } %>
-</main>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shifu DevOps | Kubernetes Application</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.25);
+        }
+
+        header h2 {
+            color: #00e5ff;
+        }
+
+        .badge {
+            background: #00c853;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 80px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container h1 {
+            font-size: 45px;
+            margin-bottom: 20px;
+        }
+
+        .container h1 span {
+            color: #00e5ff;
+        }
+
+        .subtitle {
+            color: #cfd8dc;
+            font-size: 18px;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            padding: 30px 20px;
+            border-radius: 15px;
+            border: 1px solid rgba(255,255,255,0.15);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: rgba(255,255,255,0.17);
+        }
+
+        .card h3 {
+            color: #00e5ff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #ffffff;
+            font-size: 16px;
+        }
+
+        .success {
+            color: #69f0ae;
+            font-weight: bold;
+        }
+
+        .info {
+            margin-top: 50px;
+            padding: 25px;
+            background: rgba(0,0,0,0.25);
+            border-radius: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #b0bec5;
+            margin-top: 60px;
+        }
+
+        @media(max-width: 600px) {
+            .container h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>SHIFU DEVOPS</h2>
+    <span class="badge">● Application Online</span>
+</header>
+
+<div class="container">
+
+    <h1>Welcome to <span>DevOps World!</span></h1>
+
+    <p class="subtitle">
+        Successfully deployed a Java Web Application on
+        Amazon EKS using Kubernetes, Docker and AWS.
+        <br>
+        Automating infrastructure. Simplifying deployment.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>☁ AWS Cloud</h3>
+            <p>Environment: <strong><%= environment %></strong></p>
+        </div>
+
+        <div class="card">
+            <h3>⚙ Kubernetes</h3>
+            <p>Deployment: <span class="success">Active</span></p>
+        </div>
+
+        <div class="card">
+            <h3>🐳 Docker</h3>
+            <p>Container Status: <span class="success">Running</span></p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Application</h3>
+            <p>Status: <span class="success"><%= deploymentStatus %></span></p>
+        </div>
+
+    </div>
+
+    <div class="info">
+        <h2>Deployment Information</h2>
+        <br>
+        <p>Application Name: <%= appName %></p>
+        <p>Application Version: <%= version %></p>
+        <p>Platform: Amazon Elastic Kubernetes Service</p>
+        <p>Technology: Java | JSP | Docker | Kubernetes | AWS</p>
+    </div>
+
+</div>
+
 <footer>
-  Urdu: Fateh Muhammad Jalandhari. English: M. M. Pickthall.<br>
-  Served by <%= application.getServerInfo() %> at <%= new java.util.Date() %>
+    <p>© 2026 Shifu DevOps | Built with Java & Kubernetes</p>
+    <p>Learning DevOps one deployment at a time!</p>
 </footer>
+
 </body>
 </html>
