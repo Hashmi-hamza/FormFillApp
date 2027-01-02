@@ -180,7 +180,7 @@
 </div>
 
 <footer>
-    <p>© 2026 Shifu DevOps | Built with Java & Kubernetes</p>
+    <p>© 2026 Shifus DevOps | Built with Java & Kubernetes</p>
     <p>Learning DevOps one deployment at a time!</p>
 </footer>
 
