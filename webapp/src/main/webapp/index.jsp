@@ -1,17 +1,10 @@
-<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
-<%
-    String appName = "Shifu DevOps WebApp";
-    String environment = "AWS EKS";
-    String deploymentStatus = "Running Successfully";
-    String version = "2.0";
-%>
-
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Shifu DevOps | Kubernetes Application</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOpsHub | Learn DevOps</title>
 
     <style>
         * {
@@ -22,105 +15,143 @@
         }
 
         body {
-            background: linear-gradient(135deg, #141e30, #243b55);
+            background: #0f172a;
             color: white;
-            min-height: 100vh;
         }
 
-        header {
-            padding: 25px 8%;
+        nav {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background: rgba(0,0,0,0.25);
+            padding: 22px 8%;
+            background: #111c32;
         }
 
-        header h2 {
-            color: #00e5ff;
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #38bdf8;
         }
 
-        .badge {
-            background: #00c853;
-            padding: 8px 16px;
-            border-radius: 20px;
-            font-size: 13px;
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
         }
 
-        .container {
-            max-width: 1100px;
-            margin: 80px auto;
-            padding: 20px;
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
             text-align: center;
+            padding: 110px 20px;
+            background: linear-gradient(135deg, #0f172a, #1e3a5f);
         }
 
-        .container h1 {
-            font-size: 45px;
+        .hero h1 {
+            font-size: 52px;
             margin-bottom: 20px;
         }
 
-        .container h1 span {
-            color: #00e5ff;
+        .hero h1 span {
+            color: #38bdf8;
         }
 
-        .subtitle {
-            color: #cfd8dc;
+        .hero p {
             font-size: 18px;
-            margin-bottom: 40px;
-            line-height: 1.6;
+            color: #cbd5e1;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 30px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+        }
+
+        .section {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .section p {
+            color: #cbd5e1;
         }
 
         .cards {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
+            gap: 25px;
             margin-top: 40px;
         }
 
         .card {
-            background: rgba(255,255,255,0.1);
+            background: #1e293b;
             padding: 30px 20px;
-            border-radius: 15px;
-            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 12px;
+            border: 1px solid #334155;
             transition: 0.3s;
         }
 
         .card:hover {
             transform: translateY(-8px);
-            background: rgba(255,255,255,0.17);
+            border-color: #38bdf8;
         }
 
         .card h3 {
-            color: #00e5ff;
-            margin-bottom: 15px;
+            color: #38bdf8;
+            margin: 15px 0;
         }
 
         .card p {
-            color: #ffffff;
-            font-size: 16px;
+            line-height: 1.6;
         }
 
-        .success {
-            color: #69f0ae;
-            font-weight: bold;
+        .icon {
+            font-size: 40px;
         }
 
-        .info {
-            margin-top: 50px;
-            padding: 25px;
-            background: rgba(0,0,0,0.25);
-            border-radius: 15px;
+        .about {
+            background: #111c32;
+            line-height: 1.8;
         }
 
         footer {
             text-align: center;
             padding: 25px;
-            color: #b0bec5;
-            margin-top: 60px;
+            background: #080f1e;
+            color: #94a3b8;
         }
 
         @media(max-width: 600px) {
-            .container h1 {
-                font-size: 32px;
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
             }
         }
     </style>
@@ -128,61 +159,60 @@
 
 <body>
 
-<header>
-    <h2>SHIFU DEVOPS</h2>
-    <span class="badge">● Application Online</span>
-</header>
+<nav>
+    <div class="logo">DevOpsHub</div>
 
-<div class="container">
+    <div>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+    </div>
+</nav>
 
-    <h1>Welcome to <span>DevOps World!</span></h1>
+<section class="hero" id="home">
+    <h1>Master <span>DevOps</span> Skills</h1>
 
-    <p class="subtitle">
-        Successfully deployed a Java Web Application on
-        Amazon EKS using Kubernetes, Docker and AWS.
-        <br>
-        Automating infrastructure. Simplifying deployment.
+    <p>
+        Learn modern DevOps technologies, automate deployments,
+        manage cloud infrastructure and become industry ready.
+        Start your journey from beginner to professional DevOps Engineer.
     </p>
+
+    <a href="#courses" class="btn">Explore Technologies</a>
+</section>
+
+<section class="section" id="courses">
+
+    <h2>Explore Technologies</h2>
+    <p>Learn the tools used by professional DevOps Engineers.</p>
 
     <div class="cards">
 
         <div class="card">
-            <h3>☁ AWS Cloud</h3>
-            <p>Environment: <strong><%= environment %></strong></p>
+            <div class="icon">🐧</div>
+            <h3>Linux</h3>
+            <p>Learn Linux commands, shell scripting, permissions and server management.</p>
         </div>
 
         <div class="card">
-            <h3>⚙ Kubernetes</h3>
-            <p>Deployment: <span class="success">Active</span></p>
+            <div class="icon">🐳</div>
+            <h3>Docker</h3>
+            <p>Build container images and run applications inside Docker containers.</p>
         </div>
 
         <div class="card">
-            <h3>🐳 Docker</h3>
-            <p>Container Status: <span class="success">Running</span></p>
+            <div class="icon">☸️</div>
+            <h3>Kubernetes</h3>
+            <p>Deploy, scale and manage containerized applications with Kubernetes.</p>
         </div>
 
         <div class="card">
-            <h3>🚀 Application</h3>
-            <p>Status: <span class="success"><%= deploymentStatus %></span></p>
+            <div class="icon">☁️</div>
+            <h3>AWS Cloud</h3>
+            <p>Explore EC2, S3, IAM, VPC, EKS and cloud infrastructure.</p>
         </div>
 
-    </div>
-
-    <div class="info">
-        <h2>Deployment Information</h2>
-        <br>
-        <p>Application Name: <%= appName %></p>
-        <p>Application Version: <%= version %></p>
-        <p>Platform: Amazon Elastic Kubernetes Service</p>
-        <p>Technology: Java | JSP | Docker | Kubernetes | AWS</p>
-    </div>
-
-</div>
-
-<footer>
-    <p>© 2026 Shifus DevOps | Built with Java & Kubernetes</p>
-    <p>Learning DevOps one deployment at a time!</p>
-</footer>
-
-</body>
-</html>
+        <div class="card">
+            <div class="icon">⚙️</div>
+            <h3>Jenkins</h3>
+            <p>Automate software builds
